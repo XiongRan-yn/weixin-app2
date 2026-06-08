@@ -1,0 +1,10 @@
+.container {display: flex; flex-direction: column; height: 100vh;}
+.header {padding: 20rpx; background-color: #fff; font-size: 32rpx; font-weight: bold;}
+.menu-container {flex: 1; display: flex;}
+.category-list {width: 120rpx; background-color: #f5f5f5;}
+.category-item {padding: 20rpx 0; text-align: center; font-size: 26rpx;}
+.dishes-list {flex: 1;}
+.dish-card {padding: 20rpx; border-bottom: 1rpx solid #eee;}
+.dish-name {font-weight: bold; margin-bottom: 10rpx;}
+.dish-price {color: #ff6600; font-weight: bold; margin-bottom: 10rpx;}
+.cart-button {background-color: #ff6600; color: #fff; padding: 20rpx; text-align: center; font-weight: bold;}

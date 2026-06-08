@@ -1,0 +1,11 @@
+.container {display: flex; flex-direction: column; height: 100vh;}
+.header {padding: 20rpx; background-color: #fff; font-size: 32rpx; font-weight: bold;}
+.empty {flex: 1; display: flex; justify-content: center; align-items: center; color: #999;}
+.cart-list {flex: 1;}
+.cart-item {display: flex; align-items: center; padding: 20rpx; border-bottom: 1rpx solid #eee; background-color: #fff;}
+.item-info {flex: 1;}
+.item-name {font-weight: bold; display: block; margin-bottom: 5rpx;}
+.item-price {color: #ff6600; font-weight: bold;}
+.quantity {display: flex; align-items: center; margin: 0 15rpx;}
+.quantity button {width: 40rpx; height: 40rpx; padding: 0; margin: 0 5rpx; background-color: #f0f0f0;}
+.footer {background-color: #fff; padding: 20rpx; display: flex; justify-content: space-between; align-items: center; border-top: 1rpx solid #eee;}
