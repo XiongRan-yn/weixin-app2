@@ -1,1 +1,23 @@
-<view class="container"><view class="header">菜单</view><view class="menu-container"><scroll-view class="category-list" scroll-y><view wx:for="{{categories}}" wx:key="*this" class="category-item">{{item}}</view></scroll-view><scroll-view class="dishes-list" scroll-y><view wx:for="{{dishes}}" wx:key="id" class="dish-card"><view class="dish-name">{{item.name}}</view><view class="dish-price">¥{{item.price}}</view><button size="mini" bindtap="addToCart" data-dish="{{item}}">加入</button></view></scroll-view></view><view class="cart-button" bindtap="goToCart"><text>购物车({{cartCount}})</text></view></view>
+<view class="container">
+  <view class="header">菜单</view>
+  
+  <view class="menu-container">
+    <scroll-view class="category-list" scroll-y>
+      <view wx:for="{{categories}}" wx:key="*this" class="category-item">
+        {{item}}
+      </view>
+    </scroll-view>
+    
+    <scroll-view class="dishes-list" scroll-y>
+      <view wx:for="{{dishes}}" wx:key="id" class="dish-card">
+        <view class="dish-name">{{item.name}}</view>
+        <view class="dish-price">¥{{item.price}}</view>
+        <button size="mini" bindtap="addToCart" data-dish="{{item}}">加入</button>
+      </view>
+    </scroll-view>
+  </view>
+  
+  <view class="cart-button" bindtap="goToCart">
+    <text>购物车({{cartCount}})</text>
+  </view>
+</view>

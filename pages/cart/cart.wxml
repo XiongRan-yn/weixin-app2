@@ -1,1 +1,31 @@
-<view class="container"><view class="header">购物车</view><view wx:if="{{cart.length === 0}}" class="empty"><text>购物车为空</text></view><view wx:else><scroll-view class="cart-list" scroll-y><view wx:for="{{cart}}" wx:key="id" class="cart-item"><view class="item-info"><text class="item-name">{{item.name}}</text><text class="item-price">¥{{item.price}}</text></view><view class="quantity"><button bindtap="decreaseQuantity" data-index="{{index}}">-</button><text>{{item.quantity}}</text><button bindtap="increaseQuantity" data-index="{{index}}">+</button></view><button bindtap="deleteItem" data-index="{{index}}">删</button></view></scroll-view><view class="footer"><text>总计：¥{{totalPrice}}</text><button bindtap="checkout">支付</button></view></view></view>
+<view class="container">
+  <view class="header">购物车</view>
+  
+  <view wx:if="{{cart.length === 0}}" class="empty">
+    <text>购物车为空</text>
+  </view>
+  
+  <view wx:else>
+    <scroll-view class="cart-list" scroll-y>
+      <view wx:for="{{cart}}" wx:key="id" class="cart-item">
+        <view class="item-info">
+          <text class="item-name">{{item.name}}</text>
+          <text class="item-price">¥{{item.price}}</text>
+        </view>
+        
+        <view class="quantity">
+          <button bindtap="decreaseQuantity" data-index="{{index}}">-</button>
+          <text>{{item.quantity}}</text>
+          <button bindtap="increaseQuantity" data-index="{{index}}">+</button>
+        </view>
+        
+        <button bindtap="deleteItem" data-index="{{index}}">删</button>
+      </view>
+    </scroll-view>
+    
+    <view class="footer">
+      <text>总计：¥{{totalPrice}}</text>
+      <button bindtap="checkout">支付</button>
+    </view>
+  </view>
+</view>
